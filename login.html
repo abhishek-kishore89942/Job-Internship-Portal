@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | JobConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<div class="auth-box">
+  <h2>Login</h2>
+
+  <select id="role">
+    <option value="jobseeker">Job Seeker</option>
+    <option value="admin">Admin / HR</option>
+  </select>
+
+  <input type="email" placeholder="Email">
+  <input type="password" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+</div>
+
+<script>
+function login() {
+  const role = document.getElementById('role').value;
+  if (role === 'jobseeker') {
+    window.location.href = 'jobseeker-dashboard.html';
+  } else {
+    window.location.href = 'admin-hr-dashboard.html';
+  }
+}
+</script>
+
+</body>
+</html>

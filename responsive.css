@@ -1,0 +1,261 @@
+/* ===============================
+   GLOBAL UI IMPROVEMENTS
+================================ */
+
+body {
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3 {
+    letter-spacing: 0.4px;
+  }
+  
+  button, .btn {
+    transition: all 0.25s ease;
+  }
+  
+  button:hover, .btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+  }
+  
+  /* ===============================
+     HEADER & NAVIGATION
+  ================================ */
+  
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+  }
+  
+  nav a {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  /* ===============================
+     HERO SECTION
+  ================================ */
+  
+  .hero {
+    background: linear-gradient(135deg, #0a66c2, #004182);
+    color: #fff;
+  }
+  
+  .hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .hero p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+  }
+  
+  /* ===============================
+     AUTH PAGES
+  ================================ */
+  
+  .auth-box {
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  }
+  
+  .auth-box h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  .auth-box button {
+    background: #0a66c2;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+  }
+  
+  /* ===============================
+     DASHBOARD LAYOUT
+  ================================ */
+  
+  .dashboard {
+    min-height: 100vh;
+  }
+  
+  aside {
+    min-height: 100vh;
+  }
+  
+  aside a {
+    padding: 8px 10px;
+    border-radius: 4px;
+  }
+  
+  aside a:hover {
+    background: rgba(255,255,255,0.1);
+  }
+  
+  /* ===============================
+     JOB CARDS
+  ================================ */
+  
+  .job-card {
+    border-radius: 6px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+  }
+  
+  .job-card h3 {
+    margin-bottom: 5px;
+  }
+  
+  .job-card button {
+    background: #0a66c2;
+    color: #fff;
+    border: none;
+    margin-top: 10px;
+  }
+  
+  /* ===============================
+     FORMS (CONTACT, PROFILE)
+  ================================ */
+  
+  input, textarea, select {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+  }
+  
+  input:focus,
+  textarea:focus,
+  select:focus {
+    border-color: #0a66c2;
+  }
+  
+  /* ===============================
+     RESPONSIVE BREAKPOINTS
+  ================================ */
+  
+  /* ---------- Tablets ---------- */
+  @media (max-width: 900px) {
+  
+    .hero h2 {
+      font-size: 28px;
+    }
+  
+    nav {
+      margin-top: 10px;
+    }
+  
+    .dashboard {
+      flex-direction: column;
+    }
+  
+    aside {
+      width: 100%;
+      min-height: auto;
+      display: flex;
+      justify-content: space-around;
+    }
+  
+    aside a {
+      margin-bottom: 0;
+    }
+  }
+  
+  /* ---------- Mobiles ---------- */
+  @media (max-width: 600px) {
+  
+    header {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    nav {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .hero {
+      padding: 60px 15px;
+    }
+  
+    .hero h2 {
+      font-size: 22px;
+    }
+  
+    .auth-box {
+      width: 90%;
+      margin: 60px auto;
+    }
+  
+    .job-card {
+      margin: 15px auto;
+      width: 90%;
+    }
+  
+    aside {
+      flex-wrap: wrap;
+    }
+  
+    aside a {
+      flex: 1 1 45%;
+      text-align: center;
+    }
+  
+    main {
+      padding: 20px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .navbar {
+      grid-template-columns: 1fr;
+      text-align: center;
+      gap: 15px;
+    }
+  
+    .nav-center {
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+  
+    .nav-right {
+      justify-content: center;
+    }
+  }
+
+/* ================= NAVBAR RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .navbar-inner {
+      grid-template-columns: 1fr;
+      gap: 14px;
+      text-align: center;
+    }
+  
+    .nav-center {
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  
+    .nav-right {
+      justify-content: center;
+    }
+  
+  }
+
+  @media (max-width: 600px) {
+    .hero-content {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+  
+    
